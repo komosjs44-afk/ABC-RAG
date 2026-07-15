@@ -1,0 +1,6 @@
+{
+  "name": "Book Dashboard & RAG Chatbot",
+  "description": "도서 정보를 시각화하는 대시보드와 사용자의 질문에 맞춰 도서를 추천하고 상담해주는 RAG 기반 AI 챗봇 서비스입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
